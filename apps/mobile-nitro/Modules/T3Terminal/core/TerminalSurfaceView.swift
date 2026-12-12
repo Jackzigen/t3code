@@ -390,6 +390,7 @@ public final class TerminalSurfaceView: UIView, UITextFieldDelegate, UIEditMenuI
     focusTapGesture.addTarget(self, action: #selector(handleViewportTap))
     terminalViewport.addGestureRecognizer(focusTapGesture)
     scrollPanGesture.addTarget(self, action: #selector(handleViewportPan(_:)))
+    scrollPanGesture.allowedScrollTypesMask = .all
     scrollPanGesture.maximumNumberOfTouches = 1
     scrollPanGesture.cancelsTouchesInView = false
     terminalViewport.addGestureRecognizer(scrollPanGesture)
